@@ -1,95 +1,150 @@
-<div align="center">
+ <div align="center">
 
 # Muhammed John
 
-**Co-Founder @ Smartara · AI & Data Consultant**
+### Co-Founder, CEO & CTO @ Smartara | AI & Data Consultant
 
-*MSc Data Science & AI Engineering — ENSAF, Morocco*
+**Building AI, Data & Software systems for business growth.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![Smartara](https://img.shields.io/badge/Smartara-10b981?style=for-the-badge&logo=rocket&logoColor=white)](https://www.smartara.co)
+MSc Data Science & AI Engineering · ENSAF · Fès, Morocco
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muhammedjohn.smartara.co)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Maha-Jr)
+[![Smartara](https://img.shields.io/badge/Smartara-FF5C2E?style=for-the-badge&logo=rocket&logoColor=white)](https://www.smartara.co)
 [![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedjohn3@gmail.com)
 
 </div>
 
 ---
 
-### About Me
+## About Me
 
-I co-founded **[Smartara](https://www.smartara.co)** — an AI, Data & Software agency building intelligent services and products that help businesses automate operations, engineer reliable data infrastructure, and extract real value from their data.
+I'm an AI & Data Consultant, entrepreneur, and Co-Founder, CEO & CTO of [Smartara](https://www.smartara.co), an AI and software company helping businesses grow through technology.
 
-I build production-ready AI systems and data pipelines end-to-end — from real-time streaming to LLM-powered agents to full lakehouse architectures.
+I build production-ready AI systems, intelligent automation, data pipelines, analytics platforms, and full-stack applications. My focus is on measurable business outcomes: time saved, revenue tracked, and better decisions.
 
-- Building AI & data products at **Smartara**
-- MSc Data Science & AI Engineering at **ENSAF, Morocco**
-- Based in **Morocco** · Originally from **The Gambia**
-- Fluent in **English** and **French**
-- Open to **AI/ML · Data Engineering · Data Science** opportunities
+- Co-Founder, CEO & CTO at Smartara
+- Final-year MSc Data Science & AI Engineering student at ENSAF
+- Based in Fès, Morocco. Originally from The Gambia
+- English (C2) and French (B2)
+- 22+ professional certifications
+- Open to AI, Data Engineering, and Data Science opportunities
 
----
+## Impact
 
-### Tech Stack
+| 20+ | 5.0★ | 90% | €1.8B+ | 10K+/sec | 10+ hrs |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Projects | Client rating | Less screening time | Revenue tracked | Transactions processed | Weekly time saved |
 
-**AI & Machine Learning**
+## Featured Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+| Project | Description | Impact | Stack |
+|---|---|---|---|
+| [Smartara HQ](https://www.smartara.co) | Internal business operating system | Replaced 5 paid SaaS tools | Next.js, TypeScript, Supabase, Claude API |
+| [Sales Intelligence Agent](https://github.com/Maha-Jr10/sales-intelligence-agent) | 23-tool autonomous sales research and outreach agent | 10+ hours saved weekly | Python, LangGraph, Claude, MCP |
+| [TalentIA](https://github.com/Maha-Jr10/TalentIA) | AI-powered recruitment and CV scoring | 90% less screening time | FastAPI, React, PostgreSQL |
+| [SNCF Railway Analytics](https://github.com/Maha-Jr10/SNCF-Railway-Analytics) | Railway data pipeline and BI dashboards | €1.8B+ revenue tracked | PySpark, Databricks, Power BI |
+| [Fraud Detection](https://github.com/Maha-Jr10/Fraud-Detection-Pipeline) | Real-time financial fraud detection | 80% detected in under 2 seconds | Kafka, Spark, PostgreSQL |
+| [MediCore Health](https://github.com/Maha-Jr10/MediCore-Health) | AI symptom checker for 24 conditions | 94.5% accuracy | BiLSTM, FastAPI, React |
+| [AI Content Factory](https://github.com/Maha-Jr10/AI-Content-Factory) | Multi-agent content automation | 30 days of content from one video | AI Agents, Scheduling |
+
+<details>
+<summary><b>More Projects</b></summary>
+
+| Project | Description | Stack |
+|---|---|---|
+| [Azure Databricks Lakehouse](https://github.com/Maha-Jr10/Azure-Databricks-Lakehouse) | Automated ingestion and data quality | Databricks, Delta Live Tables |
+| [PneumoScanAI](https://github.com/Maha-Jr10/PneumoScanAI) | Pneumonia detection from X-rays | ResNet50, Grad-CAM |
+| [MLflow Tracking Server](https://github.com/Maha-Jr10/MLflow-AWS-Server) | Cloud experiment tracking | MLflow, AWS |
+| [Customer Churn Prediction](https://github.com/Maha-Jr10/Customer-Churn-Prediction) | Customer churn prediction | Python, Streamlit |
+| [Northwind Data Warehouse](https://github.com/Maha-Jr10/Northwind-DWH-Talend) | Dimensional data warehouse | Talend, SQL |
+
+</details>
+
+## Products at Smartara
+
+| Product | Description |
+|---|---|
+| [GuideMeNext](https://guidemenext.smartara.co) | Learning paths in AI, Data, Cybersecurity, and Software Engineering |
+| [SmartMarket](https://smartmarket.smartara.co) | Local commerce and parcel delivery |
+| [MinistryFlow](https://ministryflow.smartara.co) | Paperless staff onboarding for The Gambia's Ministry of Health |
+| [Smartara Prospect](https://prospect.smartara.co) | AI-powered B2B lead generation and outreach |
+| [Smartara Content OS](https://content.smartara.co) | AI-powered content production |
+| [Smartara Blueprint](https://blueprint.smartara.co) | Website audits and growth roadmaps |
+
+## Experience
+
+**Co-Founder, CEO & CTO | Smartara**  
+June 2026 to Present
+
+- Lead AI architecture, product development, and client delivery.
+- Build and operate AI-powered products and business systems.
+- Manage technical strategy and product development.
+
+**Machine Learning Intern | XAI**  
+August 2025 to October 2025
+
+- Developed TalentIA, an AI recruitment platform.
+- Implemented semantic candidate matching and real-time CV scoring.
+
+**Data Science Intern | ENSAF**  
+July 2025 to August 2025
+
+- Developed product identification analytics.
+- Built a RAG assistant for product-related questions.
+
+## Education
+
+**MSc Data Science & AI Engineering**  
+ENSAF, Morocco | 2024 to Present
+
+**Engineering Preparatory Cycle, Mathematics & Computer Science**  
+ENSAF, Morocco | 2022 to 2024
+
+## Technical Skills
+
+**AI & Agentic Systems**
+
+Claude API, OpenAI API, LangChain, LangGraph, CrewAI, MCP, RAG, ChromaDB, FAISS, Ollama.
+
+**Machine Learning**
+
+Python, TensorFlow, Scikit-learn, XGBoost, NLP, Computer Vision, MLflow.
 
 **Data Engineering**
 
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
+PySpark, Databricks, Delta Lake, dbt, Kafka, Airflow, Talend, SQL.
 
-**Cloud & DevOps**
+**Analytics & BI**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+Power BI, DAX, Tableau, Grafana, Pandas, NumPy, Streamlit.
 
-**Full-Stack**
+**Full-Stack & Cloud**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+Next.js, React, TypeScript, FastAPI, Node.js, Supabase, PostgreSQL, Docker, Kubernetes, Terraform, AWS, Azure.
 
----
+## Certifications
 
-### GitHub Stats
+22+ certifications across AI/ML, Data Engineering, SQL, and Programming.
+
+## GitHub Statistics
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Maha-Jr10&show_icons=true&theme=default&hide_border=true&title_color=0ea5e9&icon_color=14b8a6&text_color=374151&bg_color=ffffff" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maha-Jr10&layout=compact&hide_border=true&title_color=0ea5e9&text_color=374151&bg_color=ffffff&langs_count=8" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Maha-Jr10&show_icons=true&hide_border=true&title_color=0ea5e9&icon_color=14b8a6&theme=default" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maha-Jr10&layout=compact&hide_border=true&title_color=0ea5e9&theme=default&langs_count=8" />
 
 </div>
 
 ---
 
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **[Sales Intelligence Agent](https://github.com/Maha-Jr10)** | AI agent that monitors companies daily and alerts sales teams to buying signals | Python · LLMs · n8n · CRM APIs |
-| **[Real-Time Fraud Detection](https://github.com/Maha-Jr10)** | Catches fraudulent transactions in <2 sec with 80% detection rate | Kafka · Spark · ML · Python |
-| **[AI Content Factory](https://github.com/Maha-Jr10)** | Turns a YouTube video into 30 days of scheduled posts across 5 platforms | LLMs · n8n · Multi-agent |
-| **[Azure Databricks Lakehouse](https://github.com/Maha-Jr10)** | End-to-end lakehouse pipeline with Delta Lake and automated quality checks | Databricks · Delta Lake · dbt |
-| **[TalentIA — AI Hiring Platform](https://github.com/Maha-Jr10)** | AI-powered CV scoring that cuts recruiter screening time by 90% | Next.js · FastAPI · Ollama |
-| **[MediCore — AI Symptom Checker](https://github.com/Maha-Jr10)** | Classifies 24 diseases from symptoms in <1 second with 94.5% accuracy | TensorFlow · Scikit-learn · FastAPI |
-
----
-
 <div align="center">
 
-*Open to AI/ML · Data Engineering · Data Science roles and collaborations*
+### Let's Build Something Impactful
+
+Open to AI Engineering, Data Engineering, Data Science, and technical consulting opportunities.
+
+[**Portfolio**](https://muhammedjohn.smartara.co) · [**LinkedIn**](https://www.linkedin.com/in/Maha-Jr) · [**GitHub**](https://github.com/Maha-Jr10) · [**Email**](mailto:muhammedjohn3@gmail.com)
 
 </div>
