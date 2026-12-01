@@ -2,7 +2,7 @@
 
 # Muhammed John
 
-**Co-Founder @ Smartara · AI & Data Engineer**
+**Co-Founder @ Smartara · AI & Data Consultant**
 
 *MSc Data Science & AI Engineering — ENSAF, Morocco*
 
