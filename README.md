@@ -127,13 +127,15 @@ Next.js, React, TypeScript, FastAPI, Node.js, Supabase, PostgreSQL, Docker, Kube
 
 22+ certifications across AI/ML, Data Engineering, SQL, and Programming.
 
-## GitHub Statistics
+## GitHub
+
+Explore my repositories, contributions, and latest projects.
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Maha-Jr10&show_icons=true&hide_border=true&title_color=0ea5e9&icon_color=14b8a6&theme=default" />
+[![GitHub](https://img.shields.io/badge/GitHub-Maha--Jr10-181717?style=for-the-badge&logo=github)](https://github.com/Maha-Jr10)
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maha-Jr10&layout=compact&hide_border=true&title_color=0ea5e9&theme=default&langs_count=8" />
+[**View All Repositories →**](https://github.com/Maha-Jr10?tab=repositories)
 
 </div>
 
